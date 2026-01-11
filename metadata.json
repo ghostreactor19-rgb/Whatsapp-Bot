@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Porté Loco237 • Mad-IQ Elite Dashboard",
+  "description": "The ultimate WhatsApp command center powered by Mad-IQ from 237. Anti-delete, stealth mode, and AI automation for Android and iOS.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
